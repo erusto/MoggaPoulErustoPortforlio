@@ -16,7 +16,6 @@ My work spans information management, data engineering, enterprise systems, huma
 
 ## Education
 
-- **MBA** — University of East London
 - **MSc Information Technology (Data Engineering)** — ISBAT University
 - **BSc Applied Information Technology** — ISBAT University
 
